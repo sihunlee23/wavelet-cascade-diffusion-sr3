@@ -1,0 +1,9 @@
+tensorflow>=2.16
+numpy
+opencv-python
+PyWavelets
+scikit-image
+matplotlib
+pandas
+pillow
+tqdm

@@ -1,0 +1,7 @@
+datasets/
+checkpoints/
+results/
+workspace/
+*.keras
+*.h5
+.ipynb_checkpoints/
